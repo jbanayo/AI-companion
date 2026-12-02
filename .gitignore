@@ -1,0 +1,23 @@
+# Personal runtime data: my actual tasks and settings. Never commit.
+data/
+
+# macOS
+.DS_Store
+
+# Node (mcp/)
+node_modules/
+dist/
+*.log
+
+# Xcode (app/)
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Swift Package Manager (app/TheListCore/)
+.build/
+.swiftpm/
+
+# Private notes: planning docs, history backup, the leak denylist. Never commit.
+notes/

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.jbanayo.thelist</string>
+	<key>CFBundleName</key>
+	<string>The Companion</string>
+	<key>CFBundleDisplayName</key>
+	<string>The Companion</string>
+	<key>CFBundleExecutable</key>
+	<string>TheList</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<!-- Menu bar only: no Dock icon, no app menu (PRD A1). -->
+	<key>LSUIElement</key>
+	<true/>
+	<!-- E8.4: Export to Reminders. macOS 14+ asks with the first key; older keys kept for completeness. -->
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>The Companion copies your open tasks into Reminders, one list per group, when you choose Export to Reminders.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>The Companion copies your open tasks into Reminders, one list per group, when you choose Export to Reminders.</string>
+	<!-- E12.2: When agents finish → Shut down asks System Events to shut down the Mac. -->
+	<key>NSAppleEventsUsageDescription</key>
+	<string>The Companion shuts down the Mac when your agents finish, if you picked Shut down under Saiyan mode.</string>
+	<!-- Where TODO.md lives until Settings (E7.1) can change it. Filled in by build-app.sh. -->
+	<key>TheListTodoPath</key>
+	<string>__TODO_PATH__</string>
+</dict>
+</plist>
